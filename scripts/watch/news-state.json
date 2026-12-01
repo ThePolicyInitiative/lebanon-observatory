@@ -2403,6 +2403,14 @@
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WLTI0V185TkZ3YTF0VlotRlQ4Yk5qY0M2Q1l2WjRSaHEtT1liM2NFX3Qzb0tXQjFqLXRkUm9haW9sWERTU01oU3pNMHZkOEZLN0VB?oc=5": {
       "on": "2026-11-30",
       "outcome": "google-redirect"
+    },
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DaF9acS1PaXhWd0NtUlR3UVBDNXQ0cFQxSTBXSFlHT2tvSGZiNU9NTlE3SlNFNUVNM2stQUJ3aFVUSkp4VGhsWTg0eUd2anFHRndR?oc=5": {
+      "on": "2026-12-01",
+      "outcome": "google-redirect"
+    },
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KeS1CeDRmUEgzQ1J5bHdjTnBLRXI5QUdnZGpzcGxTcGxoR0k3SmI2cHZwbllXZ1k0S2lkaThnVTh2SU9BUGxfRkl5Sk9hTWgxbmJiZmVHelYyZw?oc=5": {
+      "on": "2026-12-01",
+      "outcome": "google-redirect"
     }
   }
 }
