@@ -1,6 +1,6 @@
 {
   "note": "Long-form coverage and analysis of the 2024 and 2026 wars and their aftermath, compiled by hand and kept beside the live feed as history. Dates are the publisher's own. Nothing here enters any count, matrix or map.",
-  "compiled": "2026-11-26",
+  "compiled": "2026-12-02",
   "items": [
     {
       "id": "c1",
@@ -3505,6 +3505,42 @@
       "focus": "The report offers a detailed situational analysis of Lebanon's humanitarian crisis, integrating data to support decision‑makers.",
       "focusAr": "تقدم التقارير تحليلًا شاملاً للوضع الإنساني في لبنان، مدمجًا للبيانات لدعم صانعي القرار.",
       "url": "https://reliefweb.int/report/lebanon/lebanon-situation-analysis-9112026-15112026"
+    },
+    {
+      "id": "c308",
+      "year": 2026,
+      "kind": "rights",
+      "language": "en",
+      "publisher": "Human Rights Watch",
+      "title": "Lebanon: UN Finds Serious Crimes During Hostilities - Lebanon | ReliefWeb",
+      "date": "2026-12-02",
+      "focus": "Coverage by Human Rights Watch, published on ReliefWeb, describes a 1 December 2026 UN Office of the High Commissioner for Human Rights assessment of Lebanon finding that Israeli forces and Hezbollah likely committed war crimes and crimes against humanity during the 2 March to 15 June 2026 hostilities, and calls for an independent international investigation into international crimes.",
+      "focusAr": "تفيد تغطية هيومن رايتس ووتش المنشورة على ReliefWeb بتقييم لمكتب المفوض السامي للأمم المتحدة لحقوق الإنسان صدر في أول ديسمبر 2026 عن لبنان، وجد أن القوات الإسرائيلية وحزب الله ارتكبا على الأرجح جرائم حرب وجرائم ضد الإنسانية خلال الأعمال القتالية بين 2 مارس و15 يونيو 2026، ودعا إلى تحقيق دولي مستقل في الجرائم الدولية.",
+      "url": "https://reliefweb.int/report/lebanon/lebanon-un-finds-serious-crimes-during-hostilities"
+    },
+    {
+      "id": "c309",
+      "year": 2026,
+      "kind": "assessment",
+      "language": "en",
+      "publisher": "ReliefWeb",
+      "title": "Lebanon Food Security Outlook Update: Insecurity and weak livelihood recovery sustain Crisis (IPC Phase 4) outcomes, November 2026 - May 2027 - Lebanon | ReliefWeb",
+      "date": "2026-12-01",
+      "focus": "The piece covers food security outlook expectations, weak livelihood recovery, and food needs after the Lebanon wars.",
+      "focusAr": "يتناول هذا التقرير توقعات الأمن الغذائي، وضعف تعافي الأعمال، والاحتياجات الغذائية بعد الحروب في لبنان.",
+      "url": "https://reliefweb.int/report/lebanon/lebanon-food-security-outlook-update-insecurity-and-weak-livelihood-recovery-sustain-crisis-ipc-phase-4-outcomes-november-2026-may-2027"
+    },
+    {
+      "id": "c310",
+      "year": 2026,
+      "kind": "rights",
+      "language": "en",
+      "publisher": "ReliefWeb",
+      "title": "Lebanon: Israeli Military’s School Visit Endangered Children’s Right to Education - Lebanon | ReliefWeb",
+      "date": "2026-11-30",
+      "focus": "HRW's release, carried by ReliefWeb, reports that the Israeli military used a public school in Debl, southern Lebanon, for a publicity video without coordinating with school officials, and describes repeated damage to schools and the displacement of tens of thousands of children since March 2026. It also cites UN figures on nearly destroyed localities south of the forward defense line and UNICEF warnings about damaged schools, alongside responses from Debl's municipality, Lebanon's prime minister, and Caritas Lebanon.",
+      "focusAr": "تفيد تغطية هيومن رايتس ووتش المنشورة عبر ريليف ويب بأن الجيش الإسرائيلي استخدم مدرسة عامة في دبيل بجنوب لبنان في فيديو دعائي من دون التنسيق مع مسؤولي المدرسة، وتصف أضرارا متكررة لحقت بالمدارس ونزوح عشرات الآلاف من الأطفال منذ آذار 2026. كما تستند التغطية إلى أرقام الأمم المتحدة عن بلدات مدمرة إلى حد كبير جنوب خط الدفاع الأمامي، وتحذيرات يونيسف بشأن مدارس متضررة، مع ردود من بلدية دبيل ورئيس وزراء لبنان وكاريتاس لبنان.",
+      "url": "https://reliefweb.int/report/lebanon/lebanon-israeli-militarys-school-visit-endangered-childrens-right-education"
     }
   ],
   "noteAr": "تغطية وتحليلات مطوّلة لحربَي 2024 و2026 وما تلاهما، جُمعت يدوياً وحُفظت إلى جانب الشريط المباشر بوصفها أرشيفاً. التواريخ هي تواريخ النشر لدى الناشر نفسه. ولا شيء هنا يدخل في عدّ أو مصفوفة أو خريطة."

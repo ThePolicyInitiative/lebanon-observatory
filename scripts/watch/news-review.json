@@ -1,6 +1,66 @@
 {
-  "updatedOn": "2026-12-01",
+  "updatedOn": "2026-12-02",
   "items": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxON3ExYXBjbThfUnFfVVg0R2JuRGkzVVpZQ1ZPQ0FNMW1wTFV1S2pjT2lVNUhjOFByVE9YZjNjOFBGQldya0pDMXJqTm9DRWRwSHdiNE9VMFNwSFUzQk5LdFVnLWVQdDBSUkZ3NVFXNUpKdjRpLS1fNEpEU1A0d08yNjd5NEpwejZEb3gzYzRMN3dTMTBJMy1HOUczMjE2Y19PSlB4VE1qS0s3Qy1rcDRFcFMxOW5IV0hpY0QwVjdENFVaNmhfdjZSWko3S3o2U2FvNGZwZlQtQkc3b3BETlYtTExGQTdBN0JzR09FNWZmc25haDF1cVN5VjltNjNvWTlfeFh1aWFtX1hELWpRUkZIaWtzX3BSLTBQQk1XR0dTQ1RjclZqYlNCZk9PSGRvS2tJN2UxbW0xNklKTkViQUhvWkVFOHRfMjBOdDk0Q090S0pGd2VIREpvV09iZG5uZw?oc=5",
+      "title": "تعويضات الحزب: ضغط البيئة ومأزق الدولة - tayyar.org",
+      "publisher": "tayyar.org",
+      "date": "2026-11-30",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "url": "https://reliefweb.int/report/lebanon/lebanon-middle-east-escalation-ltc-situation-report-telecoms-area-12-reporting-period-november-2026",
+      "title": "Lebanon: Middle East Escalation - LTC Situation Report (Telecoms Area) #12 | Reporting period: November 2026",
+      "publisher": "ReliefWeb - Lebanon Updates",
+      "date": "2026-12-01",
+      "status": "rejected",
+      "firstSeen": "2026-12-02",
+      "problems": [
+        "actionAr: missing or under 80 characters"
+      ],
+      "resolvedUrl": "https://reliefweb.int/report/lebanon/lebanon-middle-east-escalation-ltc-situation-report-telecoms-area-12-reporting-period-november-2026"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxNWkJMY29wNkppSjhfS05tZ2k0SkNCNXRBYzFzS0NBVi10SHprenVNeFl6eDc1STgzY2ZJcUdKcDVSR1JqNXRpdF9SSDRNSGtQVEdqWjdKUm5McFQ0bDh3NkJ5V241a3R5SUR3a1dEN2hsRkR3ZkVhdFBFZVBfM2ZLRFdiblBJeGx5Q1JUc0JiYzdkbVhSQmFoYktVWDc1SmtZNDVYdmcxamNsalVOUnpMb2U5V3huX01MaVd3T3FUSl9BZjExN1V6MkFTODZKcFREMXYwX2QwQjExeVhYQm1NZUtIM2ZSQzhEYW5VWnZTYjR2bnRUby1SZV9ud21TNHpjbHVnNWxucHhCSEVrUnlvMjNkdUZ4eE5LRnU0S0VqaXhKMmNwZXBIUzhsVzJnZGNaWlk2SnlTZm9uem52ZDZFVWp3ZGFvUm5kN1FNV01GNGFJUWQ0bVJ0eTQzcmtyeGNfN2ZNYk1BOGlZSTUtREN5M3FfUWpINVdqcHJpSkdleE9IMnhranJCOWNoSHk2WE9aamhQb3hIZkNUWWljclh2Q2V2N3ctR3F6QUpiQkJia3ZYQWg1MXdlNUpZM25Xc1NSYS1acERiaVozMWE3QmZfT0FXbENfRHltQmF5ckJpeXlJOENjUWxQYVRFTEplaWVnak1KT29xam9seWlHUUZLRnN2MEVEalVIaWZQMXFEdC1UWTZNR1lJd1JDUEdzWk1VTllROWdXeGJsQQ?oc=5",
+      "title": "وزير مالية لبنان: كلفة إعادة الإعمار تتجاوز 11 مليار دولار (مقابلة) - Anadolu Ajansı",
+      "publisher": "Anadolu Ajansı",
+      "date": "2026-12-02",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxObVRIcXBOcjRSUHd4LWFsSFRCZGQ1THpYb1FBUXQxQXBlWVVHMjA1LTh5c2xFNjdkSzNRQzRSMWxPbVRMMTVKVXFDQjg5RUNjT0F3d3FrRlA3bUk3ZWtWM2tNNHI0dlk4WFlvSW5tYzVHSXJwR19DNEVtV0pHdkgyZXpSZ0RLNkdUUDdTMlYtVE01U3FLMmljOTQ2VlpZVW5aZ0oycUM5SG41ZlViam9TWm1RLW1xbmVLczFNNC1PNnZBd1pOaUF4N0ZxLXJQNm0tb1ZBa3R3WmxUcjR5cGVpbk1vcHpEZVlTbzdBQmdtRTlPaVZUMjB2RElMb01meU5xMFNNWXZoSWRIWDhKam1YNVVWV01KLWFJWTZuUHBybEY4dklzZFlySF9sUl9qLW1mdHVuU1VmNjZMVEpPczB4eTBxbFltQmo4Nmw0QV95a3R1VEt6eS1aRW05dEVsNE9SSVFWNEJqVWpVQUlKRllTQnFmb0Q1MlFIVnhPV0lia1FuOW1tWEE0eFlVQko1bFZmeE93RHBVRmxoaVFnUUZBNkVYSGxoZVFVVWhFY1VrLVRIOHZDYlYtXzd2VlpNblQ2azI0TjM3dzJXaVpkUHlLc2JVMEtZeXVkVWhpV1RoZFBjR0hwVlhqc19PYVZpamdZ?oc=5",
+      "title": "عون يناقش مع UNEP تداعيات الحرب البيئية وإعادة الإعمار · دايلي بيروت - Daily Beirut",
+      "publisher": "Daily Beirut",
+      "date": "2026-12-02",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pY0M2WWVMaF9vOWc3U3h0bmJOTW1uZ2M3UFJFT0FQV3YtR0YtMWlabjR5ekNndm53R0FMLW92V1pCOTJaYmdacDJrdw?oc=5",
+      "title": "جابر: لحماية الإنفاق الاجتماعي وتمويل التعافي وإعادة الإعمار - MTV Lebanon",
+      "publisher": "MTV Lebanon",
+      "date": "2026-12-01",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ocnBORklzcE1PR0QzeUFSX0I3cG5LX0RjbUwtNFdIVjFqTVowXzBXd054SDdQZzVLRnFjSDJfSDNqd0tCRTRaR0dDUQ?oc=5",
+      "title": "جابر يدعو إلى مكافحة التهرّب الضريبي واستقطاب الاستثمارات لتمويل إعادة الإعمار - Elsiyasa",
+      "publisher": "Elsiyasa",
+      "date": "2026-12-01",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPd3lKYXpTbXdfeEpsUk83UFhwZF95ZWFydnUya0tMeFRvdGVSNUs3dUtybXJrRVVqWlBJRnVka0dUOW8yM0pWaGQ0WEtKcWh5U2xSaGhKR20tb01GSDMzb2hUYndrUHllMG4zQUViNHJ6OXNuczhWeEZVaWhNemRfNnh4c2paWl9xZkM2dFJPamJXSzVNbXNPN1ZHYmNoWkdpNG1qSFhrVlVWUXhrNFN4azhvWnU0V2lFOGJEYU9OMmNRNTdtZmZjWnJlZmtFZHlIQ0JFNzFuM0I5cTBaNnk4UG04YXlsZTdWVFlGN3llVGNFUmE4U1pOYUtaTG1oa0I2ekFBNWYtT25adDAxdEF5UVR6ZExZYzc3R0tuS21XMUtRcjItRVhQT2FLSUd4UWxyMEExRHNMX1BmbHpKT3lRMHR5QVZXVlFlUHNBNkdOdWY2SGNlOWhHNE1JakdtUQ?oc=5",
+      "title": "فجوة الإعمار الكبرى.. هذا ما تكشفه الأرقام - نافذة العرب",
+      "publisher": "نافذة العرب",
+      "date": "2026-11-29",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-02"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DaF9acS1PaXhWd0NtUlR3UVBDNXQ0cFQxSTBXSFlHT2tvSGZiNU9NTlE3SlNFNUVNM2stQUJ3aFVUSkp4VGhsWTg0eUd2anFHRndR?oc=5",
       "title": "البنك الدولي يوظّف مفاوضيه في الإنماء والإعمار - شبكة تواصل الإخبارية",
