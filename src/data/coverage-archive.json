@@ -1,6 +1,6 @@
 {
   "note": "Long-form coverage and analysis of the 2024 and 2026 wars and their aftermath, compiled by hand and kept beside the live feed as history. Dates are the publisher's own. Nothing here enters any count, matrix or map.",
-  "compiled": "2026-12-02",
+  "compiled": "2026-12-03",
   "items": [
     {
       "id": "c1",
@@ -3541,6 +3541,30 @@
       "focus": "HRW's release, carried by ReliefWeb, reports that the Israeli military used a public school in Debl, southern Lebanon, for a publicity video without coordinating with school officials, and describes repeated damage to schools and the displacement of tens of thousands of children since March 2026. It also cites UN figures on nearly destroyed localities south of the forward defense line and UNICEF warnings about damaged schools, alongside responses from Debl's municipality, Lebanon's prime minister, and Caritas Lebanon.",
       "focusAr": "تفيد تغطية هيومن رايتس ووتش المنشورة عبر ريليف ويب بأن الجيش الإسرائيلي استخدم مدرسة عامة في دبيل بجنوب لبنان في فيديو دعائي من دون التنسيق مع مسؤولي المدرسة، وتصف أضرارا متكررة لحقت بالمدارس ونزوح عشرات الآلاف من الأطفال منذ آذار 2026. كما تستند التغطية إلى أرقام الأمم المتحدة عن بلدات مدمرة إلى حد كبير جنوب خط الدفاع الأمامي، وتحذيرات يونيسف بشأن مدارس متضررة، مع ردود من بلدية دبيل ورئيس وزراء لبنان وكاريتاس لبنان.",
       "url": "https://reliefweb.int/report/lebanon/lebanon-israeli-militarys-school-visit-endangered-childrens-right-education"
+    },
+    {
+      "id": "c311",
+      "year": 2026,
+      "kind": "assessment",
+      "language": "en/ar",
+      "publisher": "OHCHR",
+      "title": "United Nations Human Rights: Lebanon Assessment Report [EN/AR/HE]",
+      "date": "2026-12-01",
+      "focus": "A report by the UN Human Rights Office detailing alleged war crimes and crimes against humanity during the 2026 conflict, including the systematic destruction of 60 villages and 23,000 homes in southern Lebanon.",
+      "focusAr": "تقرير صادر عن مفوضية الأمم المتحدة لحقوق الإنسان يفصل جرائم حرب وجرائم ضد الإنسانية مزعومة خلال نزاع عام 2026، بما في ذلك التدمير الممنهج لـ 60 قرية و23,000 منزل في جنوب لبنان.",
+      "url": "https://reliefweb.int/report/lebanon/united-nations-human-rights-lebanon-assessment-report-enarhe"
+    },
+    {
+      "id": "c312",
+      "year": 2026,
+      "kind": "assessment",
+      "language": "en",
+      "publisher": "OHCHR",
+      "title": "United Nations High Commissioner for Human Rights Volker Türk - Remarks to the launch of the Report of the Lebanon Assessment Mission (Geneva, 2 December 2026)",
+      "date": "2026-12-03",
+      "focus": "Coverage by OHCHR presents the High Commissioner's remarks launching the Lebanon Assessment Mission report, which details alleged war crimes and crimes against humanity by Israel and war crimes by Hezbollah during the conflict since March 2026, including systematic destruction of villages, mass displacement, and targeting of civilians and infrastructure.",
+      "focusAr": "تفيد تغطية المفوضية السامية لحقوق الإنسان بتصريحات المفوض السامي عند إطلاق تقرير بعثة التقييم في لبنان، الذي يفصل الانتهاكات الجسيمة المزعومة وجرائم الحرب والجرائم ضد الإنسانية التي ارتكبتها إسرائيل وحزب الله منذ مارس 2026، بما في ذلك التدمير المنهجي للقرى، والتهجير القسري الجماعي، واستهداف المدنيين والبنية التحتية.",
+      "url": "https://reliefweb.int/report/lebanon/united-nations-high-commissioner-human-rights-volker-turk-remarks-launch-report-lebanon-assessment-mission-geneva-2-december-2026"
     }
   ],
   "noteAr": "تغطية وتحليلات مطوّلة لحربَي 2024 و2026 وما تلاهما، جُمعت يدوياً وحُفظت إلى جانب الشريط المباشر بوصفها أرشيفاً. التواريخ هي تواريخ النشر لدى الناشر نفسه. ولا شيء هنا يدخل في عدّ أو مصفوفة أو خريطة."
