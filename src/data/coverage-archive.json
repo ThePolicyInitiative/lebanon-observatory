@@ -1,6 +1,6 @@
 {
   "note": "Long-form coverage and analysis of the 2024 and 2026 wars and their aftermath, compiled by hand and kept beside the live feed as history. Dates are the publisher's own. Nothing here enters any count, matrix or map.",
-  "compiled": "2026-12-03",
+  "compiled": "2026-12-04",
   "items": [
     {
       "id": "c1",
@@ -3565,6 +3565,18 @@
       "focus": "Coverage by OHCHR presents the High Commissioner's remarks launching the Lebanon Assessment Mission report, which details alleged war crimes and crimes against humanity by Israel and war crimes by Hezbollah during the conflict since March 2026, including systematic destruction of villages, mass displacement, and targeting of civilians and infrastructure.",
       "focusAr": "تفيد تغطية المفوضية السامية لحقوق الإنسان بتصريحات المفوض السامي عند إطلاق تقرير بعثة التقييم في لبنان، الذي يفصل الانتهاكات الجسيمة المزعومة وجرائم الحرب والجرائم ضد الإنسانية التي ارتكبتها إسرائيل وحزب الله منذ مارس 2026، بما في ذلك التدمير المنهجي للقرى، والتهجير القسري الجماعي، واستهداف المدنيين والبنية التحتية.",
       "url": "https://reliefweb.int/report/lebanon/united-nations-high-commissioner-human-rights-volker-turk-remarks-launch-report-lebanon-assessment-mission-geneva-2-december-2026"
+    },
+    {
+      "id": "c313",
+      "year": 2026,
+      "kind": "rights",
+      "language": "en",
+      "publisher": "HRW",
+      "title": "Lebanon: UN Peacekeeper Withdrawal Endangers Civilians",
+      "date": "2026-12-04",
+      "focus": "HRW reporting warns that the expiry of the UNIFIL mandate at the end of 2026 endangers tens of thousands of civilians in southern Lebanon, including residents of isolated border villages, by threatening movement, humanitarian access and the voluntary return of displaced people.",
+      "focusAr": "تحذر تغطية هيومن رايتس ووتش من أن انتهاء ولاية اليونيفيل نهاية عام 2026 يعرض عشرات الآلاف من المدنيين في جنوب لبنان للخطر، بما فيهم سكان قرى حدودية معزولة، ويهدد الحركة والوصول إلى المساعدات الإنسانية والعودة الطوعية للنازحين.",
+      "url": "https://reliefweb.int/report/lebanon/lebanon-un-peacekeeper-withdrawal-endangers-civilians"
     }
   ],
   "noteAr": "تغطية وتحليلات مطوّلة لحربَي 2024 و2026 وما تلاهما، جُمعت يدوياً وحُفظت إلى جانب الشريط المباشر بوصفها أرشيفاً. التواريخ هي تواريخ النشر لدى الناشر نفسه. ولا شيء هنا يدخل في عدّ أو مصفوفة أو خريطة."
