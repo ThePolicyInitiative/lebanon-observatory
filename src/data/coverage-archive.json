@@ -1,6 +1,6 @@
 {
   "note": "Long-form coverage and analysis of the 2024 and 2026 wars and their aftermath, compiled by hand and kept beside the live feed as history. Dates are the publisher's own. Nothing here enters any count, matrix or map.",
-  "compiled": "2026-12-04",
+  "compiled": "2026-12-07",
   "items": [
     {
       "id": "c1",
@@ -3577,6 +3577,18 @@
       "focus": "HRW reporting warns that the expiry of the UNIFIL mandate at the end of 2026 endangers tens of thousands of civilians in southern Lebanon, including residents of isolated border villages, by threatening movement, humanitarian access and the voluntary return of displaced people.",
       "focusAr": "تحذر تغطية هيومن رايتس ووتش من أن انتهاء ولاية اليونيفيل نهاية عام 2026 يعرض عشرات الآلاف من المدنيين في جنوب لبنان للخطر، بما فيهم سكان قرى حدودية معزولة، ويهدد الحركة والوصول إلى المساعدات الإنسانية والعودة الطوعية للنازحين.",
       "url": "https://reliefweb.int/report/lebanon/lebanon-un-peacekeeper-withdrawal-endangers-civilians"
+    },
+    {
+      "id": "c314",
+      "year": 2026,
+      "kind": "research",
+      "language": "en",
+      "publisher": "Oxfam",
+      "title": "Who Cares Under War and Occupation? How war deepens the unequal costs of care for women in Lebanon, the Occupied Palestinian Territory and Syria - Lebanon | ReliefWeb",
+      "date": "2026-12-06",
+      "focus": "Oxfam analysis examining how war, occupation, and institutional destruction intensify women's unequal care responsibilities in Lebanon, occupied Palestinian territory, and Syria, linking care justice to accountability, reparations, and civilian infrastructure protection.",
+      "focusAr": "تحليل أوكسفام يفحص كيف تزيد الحروب والاحتلال والمسؤوليات المؤسساتية من التفاوت غير المتكافئ في مهام العناية بالنساء في لبنان والأراضي الفلسطينية المحتلة وسوريا، مستعرضة العدالة في الرعاية أمام المساءلة والتعويضات وحماية البنية التحتية المدنية.",
+      "url": "https://reliefweb.int/report/lebanon/who-cares-under-war-and-occupation-how-war-deepens-unequal-costs-care-women-lebanon-occupied-palestinian-territory-and-syria"
     }
   ],
   "noteAr": "تغطية وتحليلات مطوّلة لحربَي 2024 و2026 وما تلاهما، جُمعت يدوياً وحُفظت إلى جانب الشريط المباشر بوصفها أرشيفاً. التواريخ هي تواريخ النشر لدى الناشر نفسه. ولا شيء هنا يدخل في عدّ أو مصفوفة أو خريطة."
