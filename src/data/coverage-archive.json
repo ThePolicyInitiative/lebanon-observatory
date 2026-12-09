@@ -1,6 +1,6 @@
 {
   "note": "Long-form coverage and analysis of the 2024 and 2026 wars and their aftermath, compiled by hand and kept beside the live feed as history. Dates are the publisher's own. Nothing here enters any count, matrix or map.",
-  "compiled": "2026-12-07",
+  "compiled": "2026-12-09",
   "items": [
     {
       "id": "c1",
@@ -3589,6 +3589,18 @@
       "focus": "Oxfam analysis examining how war, occupation, and institutional destruction intensify women's unequal care responsibilities in Lebanon, occupied Palestinian territory, and Syria, linking care justice to accountability, reparations, and civilian infrastructure protection.",
       "focusAr": "تحليل أوكسفام يفحص كيف تزيد الحروب والاحتلال والمسؤوليات المؤسساتية من التفاوت غير المتكافئ في مهام العناية بالنساء في لبنان والأراضي الفلسطينية المحتلة وسوريا، مستعرضة العدالة في الرعاية أمام المساءلة والتعويضات وحماية البنية التحتية المدنية.",
       "url": "https://reliefweb.int/report/lebanon/who-cares-under-war-and-occupation-how-war-deepens-unequal-costs-care-women-lebanon-occupied-palestinian-territory-and-syria"
+    },
+    {
+      "id": "c315",
+      "year": 2026,
+      "kind": "assessment",
+      "language": "en",
+      "publisher": "UN News - Global perspective Human stories",
+      "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+      "date": "2026-12-07",
+      "focus": "UN News feature assessing the status of displaced Lebanese returning to southern Lebanon two years after conflict, emphasizing that return does not equal recovery due to damaged infrastructure, missing services, health care gaps, and restricted land access.",
+      "focusAr": "تفيد تغطية أخبار الأمم المتحدة أن العائدين إلى جنوب لبنان يواجهون بنية تحتية متضررة ونقصًا في الخدمات، ولا تُعد العودة تعافيًا فعليًا.",
+      "url": "https://news.un.org/en/story/2026/12/1168946"
     }
   ],
   "noteAr": "تغطية وتحليلات مطوّلة لحربَي 2024 و2026 وما تلاهما، جُمعت يدوياً وحُفظت إلى جانب الشريط المباشر بوصفها أرشيفاً. التواريخ هي تواريخ النشر لدى الناشر نفسه. ولا شيء هنا يدخل في عدّ أو مصفوفة أو خريطة."
