@@ -2627,6 +2627,30 @@
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE4ybzliVFYxaXFwd0FRbWRYaTlRc1RZQUNDRG1YTVZVaWY4cDBZSW5KZ2swNG5WMTFmQ3lsbTRLQ2hIUDJzZWxnTE0zOVZuOGhkY1l1dnNraHZBSzRrSG5VOTZmMkpjZnA1VzhvN2pwM0Z2bHNWNURsX1ljeERYQQ?oc=5": {
       "on": "2026-12-09",
       "outcome": "google-redirect"
+    },
+    "https://reliefweb.int/report/lebanon/lebanon-weekly-report-2-8-december-2026-0": {
+      "on": "2026-12-09",
+      "outcome": "irrelevant-page"
+    },
+    "https://reliefweb.int/report/lebanon/lebanon-unifil-withdrawal-will-create-dangerous-vacuum-and-exacerbate-rights-crisis-southern-lebanon": {
+      "on": "2026-12-09",
+      "outcome": "rejected"
+    },
+    "https://reliefweb.int/report/lebanon/lebanon-inter-agency-child-protection-working-group-war-children-carry-2026": {
+      "on": "2026-12-09",
+      "outcome": "skip: The article analyzes child protection and humanitarian response but does not nam"
+    },
+    "https://reliefweb.int/report/lebanon/lebanon-inter-agency-child-protection-working-group-connecting-evidence-hearing-voices-2025": {
+      "on": "2026-12-09",
+      "outcome": "irrelevant-page"
+    },
+    "https://reliefweb.int/report/lebanon/2026-dbayeh-camp-housing-and-population-assessment": {
+      "on": "2026-12-09",
+      "outcome": "written-archive"
+    },
+    "https://reliefweb.int/report/lebanon/mhpss-emergency-response-update-march-2-2026-august-31-2026": {
+      "on": "2026-12-09",
+      "outcome": "irrelevant-page"
     }
   }
 }

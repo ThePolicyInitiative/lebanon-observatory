@@ -2,6 +2,38 @@
   "updatedOn": "2026-12-09",
   "items": [
     {
+      "url": "https://reliefweb.int/report/lebanon/giews-country-brief-lebanon-09-december-2026",
+      "title": "GIEWS Country Brief: Lebanon 09-December-2026",
+      "publisher": "ReliefWeb - Lebanon Updates",
+      "date": "2026-12-09",
+      "status": "error",
+      "firstSeen": "2026-12-09",
+      "detail": "no reply in the response"
+    },
+    {
+      "url": "https://reliefweb.int/report/lebanon/lebanon-unifil-withdrawal-will-create-dangerous-vacuum-and-exacerbate-rights-crisis-southern-lebanon",
+      "title": "Lebanon: UNIFIL withdrawal will create dangerous vacuum and exacerbate rights crisis in southern Lebanon",
+      "publisher": "ReliefWeb - Lebanon Updates",
+      "date": "2026-12-09",
+      "status": "rejected",
+      "firstSeen": "2026-12-09",
+      "problems": [
+        "year: 2026 out of range",
+        "year 2026 disagrees with date 2026-12-09",
+        "focus: banned word \"documents\""
+      ],
+      "resolvedUrl": "https://reliefweb.int/report/lebanon/lebanon-unifil-withdrawal-will-create-dangerous-vacuum-and-exacerbate-rights-crisis-southern-lebanon"
+    },
+    {
+      "url": "https://reliefweb.int/report/lebanon/unhcr-facilitated-return-syrian-refugees-lebanon-30-november-2026",
+      "title": "UNHCR Facilitated Return of Syrian Refugees - Lebanon, 30 November 2026",
+      "publisher": "ReliefWeb - Lebanon Updates",
+      "date": "2026-12-08",
+      "status": "error",
+      "firstSeen": "2026-12-09",
+      "detail": "no reply in the response"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4ybzliVFYxaXFwd0FRbWRYaTlRc1RZQUNDRG1YTVZVaWY4cDBZSW5KZ2swNG5WMTFmQ3lsbTRLQ2hIUDJzZWxnTE0zOVZuOGhkY1l1dnNraHZBSzRrSG5VOTZmMkpjZnA1VzhvN2pwM0Z2bHNWNURsX1ljeERYQQ?oc=5",
       "title": "Responding to Ecocide in Lebanon: Recommendations for Official and Community Engagement in Sustainable Recovery. - Arab Reform Initiative",
       "publisher": "Arab Reform Initiative",
