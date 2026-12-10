@@ -1,6 +1,47 @@
 {
-  "updatedOn": "2026-12-09",
+  "updatedOn": "2026-12-10",
   "items": [
+    {
+      "url": "https://reliefweb.int/report/lebanon/unhcr-facilitated-return-syrian-refugees-lebanon-30-november-2026",
+      "title": "UNHCR Facilitated Return of Syrian Refugees - Lebanon, 30 November 2026",
+      "publisher": "ReliefWeb - Lebanon Updates",
+      "date": "2026-12-08",
+      "status": "error",
+      "firstSeen": "2026-12-09",
+      "detail": "no reply in the response"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPMzB3R2p4aVh3XzR6TEI5ZFRYXzRfR1pwSXR2Z0RNUHRrbzFzYWNOWjNRZ2ZLSDlxOFVSNjNaMWZzT3AwYkw3d2VRQm9uVW51c3YyOFY5eWZfckZpUjJYSUNITWM2eTc0NGRRQ1hPMkQwM1V0WHlWa0pxV3kyZXZhT3JGekpkM3NKaV9NQ2dudkV6ZzhKM3ZsRms0T2l6R3JZeUpMR0pINFNrNHg5OUhycG03TW9pWnFQYnFqbFZ6V1hLQllBNkx6NjVWMUlQT3lrUDc3b1k1R2F3S1JQTng3T3MxLU9ILXVDYmpxZTJRRU8zSnhvSE9sY0dNeXIxMzRlVFNvOWh0TVFvcVdJU2wyTHdSYU5MNDJhNTNCamJTeWRzT2hwMC0wQ3UzbU95Smx1eTBNUS1iQlJDTUgyM2hsVHZoWE1KMk81WnNiYWJwSjAyRHpyaTZPUUNaQ2dvZ3RwZlU1MTVPWVZPRDhPemMzZTZ3?oc=5",
+      "title": "مهنا في أوروبا: حشد الدعم للبنان والإعمار - Al Akhbar",
+      "publisher": "Al Akhbar",
+      "date": "2026-12-10",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fVVRoRmN5aWktUVUtLXRPc2xHall2WjRnMnlYYnlybHBfYUkyWjRGeTJvUkhNVzJ2eVB1R0w3VjgxeF92a1hLM0EydEg2Rkc4aUVj?oc=5",
+      "title": "رئيس الحكومة اللبنانية يؤكد استمرار دعم العائلات في قرى الجنوب والنازحين، ويتابع ترميم المدارس وبرامج المساعدات النقدية والإيجارات. - شبكة تواصل الإخبارية",
+      "publisher": "شبكة تواصل الإخبارية",
+      "date": "2026-12-10",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQdmhocGtPSllpRHUzcWQ3LUJNSzRGTkhBT3pkUTRxc2ZhMTZUY1lWbVMzU2I3bEJwNHVlMnVGVS1UeV9OdmhZdWQyMTlmdkgwLTdJc1hZcDVqS2I2ejRRcHUtRlYwbVZFSEd0dWY3LTJ0T2dzaWZGamU5YU94V1ZIY3lYMXBXUGNpM3R3clVOR3RIX3RwbkV4QVRFNnZoOHJubzJQLUE5N3R5WEt0UEtQSDBqaXVOOXcxaExiYllaRlJNSnhRTElSbGk0QUduX0hwZ25vMFVTX0h3X3Bhaml6NF9keWxCRTljR25saFpyUWxMcTlkVmFOMUJneHF2YU1nLThneXl4TUZmZ0d6dkZ0c1RkdWdFVlJQTVMwdkhPSEpjSGlleTFzd2pWUmU4TGVVZ0E0cnZaZTVEQnNzZ29pX3BxNFcwS0ZoM3R6eVF2bDI2bFZhTFp6cVo4M1lrZkd6UGRYMFRYODB4NEZNTjNsM2RWV0JjRWRuRUt6TUt3?oc=5",
+      "title": "رئيس الوزراء اللبناني: استمرار أعمال تأهيل البنية التحتية وترميم المدارس المتضررة في الجنوب - بوابة أخبار اليوم الإلكترونية",
+      "publisher": "بوابة أخبار اليوم الإلكترونية",
+      "date": "2026-12-10",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5CTWZIc0x4YmxXX19JY2hYQ0QzSXZ1X1BTak1VYTg3UUJRbmVwQk1iSnFBODF1akY3R2dZMkgxblB0M1ZxNGc?oc=5",
+      "title": "نواف سلام: دعم أهالي الجنوب اللبناني وتأمين عودة النازحين أولوية حكومية - الخلاصة نت",
+      "publisher": "الخلاصة نت",
+      "date": "2026-12-10",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-10"
+    },
     {
       "url": "https://reliefweb.int/report/lebanon/giews-country-brief-lebanon-09-december-2026",
       "title": "GIEWS Country Brief: Lebanon 09-December-2026",
@@ -23,15 +64,6 @@
         "focus: banned word \"documents\""
       ],
       "resolvedUrl": "https://reliefweb.int/report/lebanon/lebanon-unifil-withdrawal-will-create-dangerous-vacuum-and-exacerbate-rights-crisis-southern-lebanon"
-    },
-    {
-      "url": "https://reliefweb.int/report/lebanon/unhcr-facilitated-return-syrian-refugees-lebanon-30-november-2026",
-      "title": "UNHCR Facilitated Return of Syrian Refugees - Lebanon, 30 November 2026",
-      "publisher": "ReliefWeb - Lebanon Updates",
-      "date": "2026-12-08",
-      "status": "error",
-      "firstSeen": "2026-12-09",
-      "detail": "no reply in the response"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4ybzliVFYxaXFwd0FRbWRYaTlRc1RZQUNDRG1YTVZVaWY4cDBZSW5KZ2swNG5WMTFmQ3lsbTRLQ2hIUDJzZWxnTE0zOVZuOGhkY1l1dnNraHZBSzRrSG5VOTZmMkpjZnA1VzhvN2pwM0Z2bHNWNURsX1ljeERYQQ?oc=5",

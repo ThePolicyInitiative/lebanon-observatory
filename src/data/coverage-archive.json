@@ -1,6 +1,6 @@
 {
   "note": "Long-form coverage and analysis of the 2024 and 2026 wars and their aftermath, compiled by hand and kept beside the live feed as history. Dates are the publisher's own. Nothing here enters any count, matrix or map.",
-  "compiled": "2026-12-09",
+  "compiled": "2026-12-10",
   "items": [
     {
       "id": "c1",
@@ -3613,6 +3613,42 @@
       "focus": "The assessment presents a building-by-building enumeration of Dbayeh Camp, counting 385 households and 1,143 individuals and estimating a total population of about 1,285 people in 423 households.",
       "focusAr": "It finds that most households are small, owner-occupied nuclear family units and that the camp hosts an older population than the wider Palestinian refugee community.",
       "url": "https://reliefweb.int/report/lebanon/2026-dbayeh-camp-housing-and-population-assessment"
+    },
+    {
+      "id": "c317",
+      "year": 2026,
+      "kind": "research",
+      "language": "en",
+      "publisher": "ReliefWeb",
+      "title": "Lessons from Tahaddi Lebanon's wartime responses | The Chronicles of Displacement",
+      "date": "2026-12-10",
+      "focus": "The article analyzes how the community-based NGO Tahaddi Lebanon in the Hay El Gharbeh informal settlement adapted its services during the 2024 and 2026 attacks, cutting back on-site operations while still serving residents. It also outlines three lessons on resilience and the limits of community-based humanitarian models.",
+      "focusAr": "It stresses the effects of security threats, evacuation orders, and staff displacement on local NGOs, revealing both strengths and gaps in their operational strategies.",
+      "url": "https://reliefweb.int/report/lebanon/lessons-tahaddi-lebanons-wartime-responses-chronicles-displacement"
+    },
+    {
+      "id": "c318",
+      "year": 2026,
+      "kind": "assessment",
+      "language": "en",
+      "publisher": "UN Office for the Coordination of Humanitarian Affairs",
+      "title": "Lebanon: Inter-Agency Response Update #3 (As of 30 November 2026)",
+      "date": "2026-12-10",
+      "focus": "Coverage by the UN Office for the Coordination of Humanitarian Affairs describes continued military activity, restrictions on civilian movement and limited access to agricultural land and essential services in southern Lebanon constraining sustainable returns. It reports approximately 290,104 people remaining displaced, with limited affordable accommodation and uncertainty over rental assistance, alongside urgent gaps in heating fuel and winter relief items for displaced people with limited resources.",
+      "focusAr": "تفيد تغطية مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية بأن استمرار النشاط العسكري وقيود حركة المدنيين ومحدودية الوصول إلى الأراضي الزراعية والخدمات الأساسية في جنوب لبنان يحد من العودة المستدامة. وتفيد التغطية بأن نحو 290,104 أشخاص ما زالوا نازحين، مع محدودية السكن الميسور التكلفة وعدم اليقين بشأن استمرارية المساعدة الإيجارية، إلى جانب فجوات عاجلة في وقود التدفئة ومواد الإغاثة الشتوية للنازحين ذوي الموارد المحدودة.",
+      "url": "https://reliefweb.int/report/lebanon/lebanon-inter-agency-response-update-3-30-november-2026"
+    },
+    {
+      "id": "c319",
+      "year": 2026,
+      "kind": "rights",
+      "language": "en",
+      "publisher": "GCR2P",
+      "title": "Atrocity Alert No. 506: Lebanon, Myanmar (Burma) and El Salvador",
+      "date": "2026-12-09",
+      "focus": "Coverage by the Global Centre for the Responsibility to Protect summarises an OHCHR report on Lebanon covering 2 March to 15 June 2026, with its findings on killings, displacement and destruction in the south and the approaching drawdown of the UN Interim Force in Lebanon, alongside sections on Myanmar and El Salvador.",
+      "focusAr": "تفيد تغطية المركز العالمي لمسؤولية الحماية بتلخيص تقرير صادر عن مفوضية الأمم المتحدة السامية لحقوق الإنسان عن لبنان يغطي الفترة من 2 مارس إلى 15 يونيو 2026، مع نتائجه بشأن القتل والنزوح والدمار في الجنوب واقتراب انسحاب قوة الأمم المتحدة المؤقتة في لبنان، إلى جانب أقسام عن ميانمار والسلفادور.",
+      "url": "https://reliefweb.int/report/lebanon/atrocity-alert-no-506-lebanon-myanmar-burma-and-el-salvador"
     }
   ],
   "noteAr": "تغطية وتحليلات مطوّلة لحربَي 2024 و2026 وما تلاهما، جُمعت يدوياً وحُفظت إلى جانب الشريط المباشر بوصفها أرشيفاً. التواريخ هي تواريخ النشر لدى الناشر نفسه. ولا شيء هنا يدخل في عدّ أو مصفوفة أو خريطة."
