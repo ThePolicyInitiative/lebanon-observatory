@@ -2687,6 +2687,22 @@
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5CTWZIc0x4YmxXX19JY2hYQ0QzSXZ1X1BTak1VYTg3UUJRbmVwQk1iSnFBODF1akY3R2dZMkgxblB0M1ZxNGc?oc=5": {
       "on": "2026-12-10",
       "outcome": "google-redirect"
+    },
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JSjR2NDlFOUNjbi1YTjI2alJsQTBXT05keHFYS3VuS3VhRlB2Q1gtVVFBci1PWV84MjhySUwzSHpKd0lBc1N0bjF1UjVtbUpCWm8w?oc=5": {
+      "on": "2026-12-11",
+      "outcome": "google-redirect"
+    },
+    "https://reliefweb.int/report/lebanon/irc-urges-us-government-reverse-decision-ending-temporary-protected-status-lebanon": {
+      "on": "2026-12-11",
+      "outcome": "skip: The page concerns a US policy decision on Temporary Protected Status and does no"
+    },
+    "https://reliefweb.int/report/lebanon/unhcr-facilitated-return-syrian-refugees-lebanon-30-november-2026": {
+      "on": "2026-12-11",
+      "outcome": "skip: The page reports UNHCR-facilitated Syrian refugee returns to Syria, which is not"
+    },
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GTktWVVZIMUJQRUZnWW15R3ZXUGd6LUpZT01lUEMwMUM1NGxqNGlDYk5HX1NFYS1pd2ZqVGd6cFJWVmFtUGJWLUg5YUZEUzEyRVo0?oc=5": {
+      "on": "2026-12-11",
+      "outcome": "google-redirect"
     }
   }
 }

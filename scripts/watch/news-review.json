@@ -1,6 +1,22 @@
 {
-  "updatedOn": "2026-12-10",
+  "updatedOn": "2026-12-11",
   "items": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JSjR2NDlFOUNjbi1YTjI2alJsQTBXT05keHFYS3VuS3VhRlB2Q1gtVVFBci1PWV84MjhySUwzSHpKd0lBc1N0bjF1UjVtbUpCWm8w?oc=5",
+      "title": "تعويضات الحرب ومسح الأضرار معلقة - شبكة تواصل الإخبارية",
+      "publisher": "شبكة تواصل الإخبارية",
+      "date": "2026-12-08",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GTktWVVZIMUJQRUZnWW15R3ZXUGd6LUpZT01lUEMwMUM1NGxqNGlDYk5HX1NFYS1pd2ZqVGd6cFJWVmFtUGJWLUg5YUZEUzEyRVo0?oc=5",
+      "title": "جابر: إعادة هيكلة المصارف والدين العام شرط لاستعادة تمويل التعافي وإعادة الإعمار في لبنان - شبكة تواصل الإخبارية",
+      "publisher": "شبكة تواصل الإخبارية",
+      "date": "2026-12-07",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-11"
+    },
     {
       "url": "https://reliefweb.int/report/lebanon/unhcr-facilitated-return-syrian-refugees-lebanon-30-november-2026",
       "title": "UNHCR Facilitated Return of Syrian Refugees - Lebanon, 30 November 2026",
