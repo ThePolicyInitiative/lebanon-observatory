@@ -2839,6 +2839,14 @@
     "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNVGJKNnRWbTA4V1VPWnA4MlV5TThUT1pIYU5VNGg2Q21HZlE2WXh0b1U5bmpacF9TM25ZX3hWZGliaHJSNTJETFRTQ28tU0xQTlh5WnNhZjVuN2tqOXlLRV8xMTY5dzNRa2hnNXZINEhLWk0xUU9PdGlnS1pnOWZMRXRrZHFKR1hEekk4MThlWUJoRVJwMG5zUVdaMXVGVzBaNW1EOVpOeTJ6RGJobUhiSWxfa2pocms4WkVKNzhYSUFmbW5GQlAxakZpelFfeEE0ZmQ2QUhuNEJMQ3pqbGRab0I0MHlTYlNXdlNabUtXdzJad2xCZWVSWGNpSThxUlBfM0owbkNPS1ZOaUZHYk5RLTIzVmNYVmQ1WTJlVHZ2RE5Hb2dubTU0RzlyOTdwZWQzUmFtU01WSFdNOG91SmJqYmFFZGFjMjFVdkpQcXNKZHQzSDJzZ2drSmVqWQ?oc=5": {
       "on": "2026-12-16",
       "outcome": "google-redirect"
+    },
+    "https://reliefweb.int/report/lebanon/community-led-resilience-amid-displacement-lessons-lebanon-chronicles-displacement": {
+      "on": "2026-12-16",
+      "outcome": "rejected"
+    },
+    "https://reliefweb.int/report/lebanon/strengthening-lebanons-child-protection-sub-sector-resilience-2026": {
+      "on": "2026-12-16",
+      "outcome": "skip: The page is a UNHCR policy analysis on child protection system governance, not a"
     }
   }
 }

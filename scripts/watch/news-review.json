@@ -6,9 +6,13 @@
       "title": "Community-led resilience amid displacement: lessons from Lebanon | The Chronicles of Displacement",
       "publisher": "ReliefWeb - Lebanon Updates",
       "date": "2026-12-16",
-      "status": "error",
+      "status": "rejected",
       "firstSeen": "2026-12-16",
-      "detail": "no reply in the response"
+      "problems": [
+        "year: 2026 out of range",
+        "year 2026 disagrees with date 2026-12-16"
+      ],
+      "resolvedUrl": "https://reliefweb.int/report/lebanon/community-led-resilience-amid-displacement-lessons-lebanon-chronicles-displacement"
     },
     {
       "url": "https://reliefweb.int/report/lebanon/strengthening-lebanons-child-protection-sub-sector-resilience-2026",
