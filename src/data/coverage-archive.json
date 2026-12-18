@@ -1,6 +1,6 @@
 {
   "note": "Long-form coverage and analysis of the 2024 and 2026 wars and their aftermath, compiled by hand and kept beside the live feed as history. Dates are the publisher's own. Nothing here enters any count, matrix or map.",
-  "compiled": "2026-12-10",
+  "compiled": "2026-12-18",
   "items": [
     {
       "id": "c1",
@@ -3649,6 +3649,18 @@
       "focus": "Coverage by the Global Centre for the Responsibility to Protect summarises an OHCHR report on Lebanon covering 2 March to 15 June 2026, with its findings on killings, displacement and destruction in the south and the approaching drawdown of the UN Interim Force in Lebanon, alongside sections on Myanmar and El Salvador.",
       "focusAr": "تفيد تغطية المركز العالمي لمسؤولية الحماية بتلخيص تقرير صادر عن مفوضية الأمم المتحدة السامية لحقوق الإنسان عن لبنان يغطي الفترة من 2 مارس إلى 15 يونيو 2026، مع نتائجه بشأن القتل والنزوح والدمار في الجنوب واقتراب انسحاب قوة الأمم المتحدة المؤقتة في لبنان، إلى جانب أقسام عن ميانمار والسلفادور.",
       "url": "https://reliefweb.int/report/lebanon/atrocity-alert-no-506-lebanon-myanmar-burma-and-el-salvador"
+    },
+    {
+      "id": "c320",
+      "year": 2026,
+      "kind": "research",
+      "language": "en",
+      "publisher": "ODI - Humanitarian Practice Network",
+      "title": "What brings people back? Reflections on trust and humanitarian action | The Chronicles of Displacement",
+      "date": "2026-12-18",
+      "focus": "The article reflects on accountability and trust in humanitarian action as factors influencing the return of displaced people in Lebanon, drawing on the author's experience with the Chronicles of Displacement initiative.",
+      "focusAr": "تتأمل المقالة في المساءلة والثقة في العمل الإنساني كعوامل تؤثر في عودة النازحين في لبنان، مستندة إلى تجربة الكاتب مع مبادرة \"سجل النزوح\".",
+      "url": "https://reliefweb.int/report/lebanon/what-brings-people-back-reflections-trust-and-humanitarian-action-chronicles-displacement"
     }
   ],
   "noteAr": "تغطية وتحليلات مطوّلة لحربَي 2024 و2026 وما تلاهما، جُمعت يدوياً وحُفظت إلى جانب الشريط المباشر بوصفها أرشيفاً. التواريخ هي تواريخ النشر لدى الناشر نفسه. ولا شيء هنا يدخل في عدّ أو مصفوفة أو خريطة."

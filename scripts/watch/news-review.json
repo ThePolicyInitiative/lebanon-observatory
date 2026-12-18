@@ -2,6 +2,100 @@
   "updatedOn": "2026-12-18",
   "items": [
     {
+      "url": "https://reliefweb.int/report/lebanon/unhcr-lebanon-operational-update-november-2026",
+      "title": "UNHCR Lebanon- Operational Update (November 2026)",
+      "publisher": "ReliefWeb - Lebanon Updates",
+      "date": "2026-12-18",
+      "status": "rejected",
+      "firstSeen": "2026-12-18",
+      "problems": [
+        "year: 2026 out of range",
+        "year 2026 disagrees with date 2026-12-18"
+      ],
+      "resolvedUrl": "https://reliefweb.int/report/lebanon/unhcr-lebanon-operational-update-november-2026"
+    },
+    {
+      "url": "https://reliefweb.int/report/lebanon/gender-and-power-time-crisis-analysis-liberate-oxfam-lebanon",
+      "title": "Gender and Power in a Time of Crisis - An Analysis for LIBERATE OXFAM Lebanon",
+      "publisher": "ReliefWeb - Lebanon Updates",
+      "date": "2026-12-18",
+      "status": "rejected",
+      "firstSeen": "2026-12-18",
+      "problems": [
+        "year: 2026 out of range",
+        "year 2026 disagrees with date 2026-12-18"
+      ],
+      "resolvedUrl": "https://reliefweb.int/report/lebanon/gender-and-power-time-crisis-analysis-liberate-oxfam-lebanon"
+    },
+    {
+      "url": "https://reliefweb.int/report/lebanon/lebanon-msf-transitions-activities-support-sustainable-care-baalbek-hermel",
+      "title": "Lebanon: MSF transitions activities to support sustainable care in Baalbek-Hermel",
+      "publisher": "ReliefWeb - Lebanon Updates",
+      "date": "2026-12-18",
+      "status": "rejected",
+      "firstSeen": "2026-12-18",
+      "problems": [
+        "dateText/dateTextAr: one language carries it and the other does not"
+      ],
+      "resolvedUrl": "https://reliefweb.int/report/lebanon/lebanon-msf-transitions-activities-support-sustainable-care-baalbek-hermel"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NY0YxWVJXX3RiSXVFRXVfYlpKUHctRkxWNVp1NTdpU0dxSHE4Nl9taldoM3BpZG1iQnV3elNyalQ1bUdISUc2NXVRaVkyVnc?oc=5",
+      "title": "قرض الـ250 مليون دولار لإعادة إعمار لبنان.. أموال متاحة وورش الإعمار لا تزال تنتظر! - الجريدة ـ لبنان",
+      "publisher": "الجريدة ـ لبنان",
+      "date": "2026-12-18",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNXzdZTnM5dGZKS0ZYV19RSmxEQ21KNFh6M1NOZUdIM2lMaUdySm5HdWtQckJaRHpzX1owNHg1RTZRRmxvelVYaW92TU8wWnBocjdlTlpRN2J4emhOV1A2UUJ6YU5NRlFYRUR3U3ZfOXBJNzZaRzh6SDdoUG1aMTZfZ1UzYXJjcnFraWlFLVY2OHlJR1pXSi02di0yTEh1RnVvUnVMN3dockhHMzNCTWJWakh6NHpWNGdVZHFrVS1fcHF2SWZrS3NRWFJXZ3kyU1I5VHBwakg0cHEwTHNYN3dSd2k3LUQtUDdpQnhNYWM2LXVYYUppRXduWmV3SXhVVjVDTWw0QmpkTjB5UVRUMDVITGE3QksyMnZnOVZzem8taE5wQU83d2JfQkxXTE5zWVZHR3RTWE0wYnY1MEJuX2FGaHlOYW83R1g0WGJ3b2VGa2g4S0EyVmFWdFJMTTJ2VHcxRnFpTjhYTVk5bXVFNnc0N185VExTdGJXNjV3UzdQQWlnMmlLUkt5S1JYUlVVdUZsZmphYU1pS3EtRk1pdVZFcHhocmpPU183MXNuX0NVeHE0U0xGQVhz?oc=5",
+      "title": "إعادة إعمار الجنوب والإصلاح الاقتصادي على طاولة بري والدردري - Lebanonfiles",
+      "publisher": "Lebanonfiles",
+      "date": "2026-12-18",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPSG1SazlRUkJldTF0dDFtTXdCSjJlUENhX3VBYXFlX3pQNTBzTGdVUlM5cHUzamJHamJjRnN1ajRNM1J6MHltamZSRS1ReWtEMXdRMEJ0Q3RiSF84c21hZm5jQU5UMHhEdFliM1hZZ3NfT3NvMzdjWG1wTlo2dmh6MVlTN0xUaUpBOFFUTFBtZ2ZlSG05WElFQU9hMnRrUkhYeTY0TWtfaVA2WjZvelB0UFN1VWpTOFNfaFMtaEJoYlFjM0R4eE81MnpxWFlZd2IwSk90Y2VYQWtPR05QT0NSc2VDUVhoTUNXMk8xQ09WOGQ5SU91WHRkazNVcUVGLVg1VDFsdHlhTkU1MFVreEswemxPSVZhMFhSTTczdWRjcVp1MWJPS090ejhMT1dQdHNGdENILWc4ejRCZjhhUkFwaktVTUlEU3ltVzlfVTlfTGNIX21KV21KZXgzaFNpbzRtTGxjeW9LZ1J0SjFYR2YyZUNZLWxHa0t5MzJ5RzVLc19VclJld0V0eFRKOUhnRnNVNzJhY0o3T0xKRm1XaUhXV3JRRDdIV2ttaDNWRkhxbG41dFF1MUh2b1V0cHZseDg2emlNRGc3ZlFBdjdoRmpJWkpaZUpST0dnWFF0a1FteUNYZE44THJ5REI2Rmp1UQ?oc=5",
+      "title": "من التعافي إلى إعادة الإعمار... خطط أممية للجنوب على طاولة بري - Lebanon Debate",
+      "publisher": "Lebanon Debate",
+      "date": "2026-12-18",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80LVV4QzRncUhGeUM0UXpiMXROd2tVR0J0bk1oRTdBYnBzTlFWdlZVNkVzdWhpYk5TbnpiRzlHTEF6Z18tVHFiVEw1WQ?oc=5",
+      "title": "بري يبحث مع برنامج الأمم المتحدة الإنمائي في التعافي وإعادة إعمار الجنوب - Elsiyasa",
+      "publisher": "Elsiyasa",
+      "date": "2026-12-18",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR0hyOUo1OVpXM1V3S3hGVmVjb1ljOXhEb0U3dmJTaGYxUWV3ak1VSWJHTVFoTHZiSkMzWTBQVVlfWEdJZHpqTTFySnhnM0o2V3hvVVQtUTRwSGRHa1QyaDUzYVpGaE8xa05HU29lMHRjZ1NKcFMtekJyTnNJUFBpTXllYTE?oc=5",
+      "title": "Nabih Berri et le PNUD : reconstruction du Sud - Daily Beirut",
+      "publisher": "Daily Beirut",
+      "date": "2026-12-18",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNalV6ZEM3Qk1JRUhzV1l0d0I0cWtjY2tQeVU0SWJ4R1pEbEh6bzZRdVJnODduMmxVd1lUelY1YklXUU5fNFh5S19jRm1XRVhaUHgtVjlld0JrTzZxdDZDUVJaNVM2MjlpMDZCTmR2YVkyQnJCLXVnODFYdUl4T3hvWlhmeWVJX1Z0SFFFNVJScUJHMjBrR0hpMEpsV09IWWttallOWFZEVVc5eXdmZXF2TEwxX01zaEJpbElmaF9RaGY2MERvRWhNR1VOdGtWakRNa3o4UkdOTTl6OHdOVTVoWHRoelg0RGwxM0RObWY5UmtyQ3kxdFE?oc=5",
+      "title": "\"Lebanon Sovereignty Initiative\": Engineering Hezbollah Disarming Under the Ruse of Reconstruction and International Aid - اسلام تايمز",
+      "publisher": "اسلام تايمز",
+      "date": "2026-12-17",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxQRUN0NE1iUEZKellxUXNXYmdlVWkzZnlROHNQcEU2S0ZNQWJONkVjb1JKRm0yWUtoZzZfWlRlQ2FWeTY5Y0tCNW1Fbnl4X2x6Z1ltYlhNTmdvcnlTRTlVT2hlY1lSejI5RFU1SGtkbE9TeWRWaF80WnVRMEhYZVg2LTBtejJ2Ym9CZHQxc2VnQkJvME5Xd2lIUVBVSXZaZFJXSmtYSjZXRy1ibUZWWGgzM3Q1QlpwX3dwOVJQZXI2MG1Vd3ZjSkpJb0VuNlp3ZWZXaFVTbjdHeTlGS3hSSmRsTXBnMXZMZzA1Q1RBendnMWdNeWVxT1o2NVVFWkt3MGhzRnlnYlE4eFJRdnpyQWNydXNpNHZtZTZmTVgyY0RGcDdZaThIWFdOZ3JDcERGQ2FiRjV5eU5NRmZoa2hCdGxkMkhyQ3VtdzVRTGhEdWlNUEdHckhaVlNUQ3AyUktzeUJEUjlyZ0FyQXhBOTZnMlRuRXZsckVWc25DNi15ZEJ1ZnV1VXRrakw2X1YycHFmSFNkQjRwOUN4SFhtYk1uSVQ4eFJ1WUk0cjlVZWJTaW1rM3pwdkFJaVlXQ1JaanpjTkh2YXRSNTFfM3RGWFdQM2tIWXUxMkpicG1CT3dLREZ0RGk2TEd6RGhDUTVWT2dZcU9ncHZIZ05HNFZ2S3FnaUJlTWdVSG0?oc=5",
+      "title": "من حصرية السلاح إلى إعادة الإعمار... أجندة الوفد النيابي في باريس - akhbaralyawm.com",
+      "publisher": "akhbaralyawm.com",
+      "date": "2026-12-15",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-18"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9obkVVX3RhQmp0U1hGcjFSbVRxdmJnYUQ1d1l4Q0s1eW1IWVRVNWxmaVZfREVaZ2wxV0xlWmpndDdvNzRlTjJCNzUxQ3dxLVg3eUc4a3BJbW5PXzJG?oc=5",
       "title": "جوزيف عون: 2027 عام استكمال إنقاذ الدولة وانسحاب إسرائيل وإعادة إعمار الجنوب - الوطن",
       "publisher": "الوطن",
