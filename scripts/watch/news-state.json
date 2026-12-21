@@ -2967,6 +2967,18 @@
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdzM3MWx5bDVhaU1CLTZsaGh6UGZYcjVfSGctNzRNX2dGb0hmZUUzRjhzVE1aUnlENFBkWDI1azhqek5IWnNxVHotWmVRS0ozdnVSQndlazdYQkNFTkFaSXZ4M2VBeTBUOEhTYUZuWHQ5dUxBbk9TeGdtVXBEaHd3Nkdkb1NReVRWMk1ldTVOQi1BQW5VS1F3NkRyc21HeGhCYjBINVZmb3JQUU9lZlRGbVZsRVFZWU5BWjhwOFB6MDhGYW5TR0FlU1lJNG90c3EyYi1Ia1Q4M2FvN3hXSUNtZ2JJaw?oc=5": {
       "on": "2026-12-21",
       "outcome": "google-redirect"
+    },
+    "https://reliefweb.int/report/lebanon/lebanon-six-months-ceasefire-115000-children-still-displaced-israeli-attacks-continue": {
+      "on": "2026-12-21",
+      "outcome": "skip: The page reports displacement and attacks, not a concrete reconstruction action "
+    },
+    "https://news.google.com/rss/articles/CBMijgNBVV95cUxQS2ptaWpFVFZEWVhpQkloTGpxdERkRUlRMFB5c1FNRWlWdi1MYTRYQWZQQUY2ZzJxYmt5aDNHb2NzMlozekViRjF0REtyRjRJZm0tSEdzbWp2YjJNalRLalNPMlI3MGpGa19nVnd5SEVNZDl0Yl9yOWhXMHBMUkduYTduWGN0dG5NNEx1MXR2SnY3MUhMaDU4bmdQaFFfTXVURmoxQ3pyd0cydngyU2xPRkJyaEhtVzNaZFdrWFJNX05EVlR3b0JiNU1ualRIRlRydzVVSHdqWnlyMmE5OVVmUGNpejRBalV1blNrS3pQS3Zud2VHdXZXaml1U3owU1hUb2p6MTdDX1ZXQXJlX0xFNUtDYU13TXZFOXVmQXBpQ2ZDOFNsN3JpQWNCUDFXeFVuVktVLVFXNHBmMGYyd3cxRVc2NFBGZDhvQWE1Zy13UV9JM2QzSWdyRlZwdGdsTU1uTThoUTVydlVWYXpCLTR2ay1qWGJOZ2RHRHJYRlc5WkJXYzVQVHhfVVI4Q1ZsQQ?oc=5": {
+      "on": "2026-12-21",
+      "outcome": "google-redirect"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGtRSnN5MGVKU3NSUTExOGJKRXpVdU1hZTNLZHpWeElIV0dyNEJ6c0d6cnRUZUt0b3MzRVFDWW5SZG0wUlJXdjROcGs0b1dfX0xhSW1ZZ3VlaFl0QS1xbUtaZ3ZEQ05iUFJLczFiZ01LeXFHNEl1cWY2YTNVczRXMlktRVVZdlJFcmVUR05EWFRMTlFucHc?oc=5": {
+      "on": "2026-12-21",
+      "outcome": "google-redirect"
     }
   }
 }
