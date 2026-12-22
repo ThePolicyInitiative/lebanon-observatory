@@ -2979,6 +2979,10 @@
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGtRSnN5MGVKU3NSUTExOGJKRXpVdU1hZTNLZHpWeElIV0dyNEJ6c0d6cnRUZUt0b3MzRVFDWW5SZG0wUlJXdjROcGs0b1dfX0xhSW1ZZ3VlaFl0QS1xbUtaZ3ZEQ05iUFJLczFiZ01LeXFHNEl1cWY2YTNVczRXMlktRVVZdlJFcmVUR05EWFRMTlFucHc?oc=5": {
       "on": "2026-12-21",
       "outcome": "google-redirect"
+    },
+    "https://reliefweb.int/report/lebanon/lebanon-civil-unrest-2026-dref-operation-mdrlb021": {
+      "on": "2026-12-22",
+      "outcome": "skip: The page reports civil unrest and does not describe any concrete reconstruction-"
     }
   }
 }
