@@ -3027,6 +3027,22 @@
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13cExTeTJ0R253bHotbzhWR3A1RHpnT0ppRWRSVU9mRVdfR0E2N19OWWxBaFlCWEtONFk4aFN0SXltbmRadlRwRFZaLWxUS2NZSll6ZEE1VnRzZ9IBX0FVX3lxTE9GTnh0Z2lHUDF2ejh5dVgwZklxNnNFQmY4dW9iY3FKVEw5MElaX3Q2LWdSN0pWU0QwZE4tWmFsa2JfVWRLREJlTTU0alg4YS1wNzZFeXl5WV9hS2VJVVlj?oc=5": {
       "on": "2026-12-22",
       "outcome": "google-redirect"
+    },
+    "https://reliefweb.int/report/lebanon/lebanon-inter-agency-response-update-4-15-december-2026": {
+      "on": "2026-12-23",
+      "outcome": "skip: The page describes humanitarian conditions and gaps without attributing a concre"
+    },
+    "https://reliefweb.int/report/lebanon/lebanon-mobility-snapshot-round-121-22-december-2026": {
+      "on": "2026-12-23",
+      "outcome": "irrelevant-page"
+    },
+    "https://reliefweb.int/report/lebanon/unfpa-situation-report-lebanon-crisis-9-november-11-december-2026": {
+      "on": "2026-12-23",
+      "outcome": "rejected"
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQmtPUTFQU2hvTFdrZkZZaDlISGtwTlg5bGN5ZlJMcEdkeklDVWNGR1k1ZzRBNUlSX3g3My13cjdFUFFzclJQMEhvaE51RnRLUzJ0Q3JPLWFENlZEYTdJUlpReE1qb2JQaFN1VklzUTdBSm9OMzc5Q1J5UDhUaEp0RkROMVpzbzFRSmF6NEdqZURaTHJsazRia0xUUzRjYVJXRkcxNGtEeFFSODNK?oc=5": {
+      "on": "2026-12-23",
+      "outcome": "google-redirect"
     }
   }
 }
