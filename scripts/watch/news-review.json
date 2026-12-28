@@ -1,6 +1,44 @@
 {
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-28",
   "items": [
+    {
+      "url": "https://reliefweb.int/report/lebanon/lebanon-situation-analysis-07122026-13122026",
+      "title": "Lebanon Situation Analysis: (07/12/2026 - 13/12/2026)",
+      "publisher": "ReliefWeb - Lebanon Updates",
+      "date": "2026-12-28",
+      "status": "rejected",
+      "firstSeen": "2026-12-28",
+      "problems": [
+        "year: 2026 out of range",
+        "year 2026 disagrees with date 2026-12-28"
+      ],
+      "resolvedUrl": "https://reliefweb.int/report/lebanon/lebanon-situation-analysis-07122026-13122026"
+    },
+    {
+      "url": "https://reliefweb.int/report/lebanon/lebanon-situation-analysis-23112026-29112026",
+      "title": "Lebanon Situation Analysis: (23/11/2026 - 29/11/2026)",
+      "publisher": "ReliefWeb - Lebanon Updates",
+      "date": "2026-12-28",
+      "status": "error",
+      "firstSeen": "2026-12-28",
+      "detail": "no reply in the response"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxNZU5wSnBCMEF4anV1eUFJQ2U2QUJCN1NnckRyeUJwSGdpdXZ1ek1zd0RBN1NENElzdEdlV0s1cUhHWW90ajE2NnpySEJIQXk2M01ZU0pMMzBtclZkdjVKN2NCd1drQm9DV1AzNWc3TnhBYUJsYlhZZXhzTy1EMjNWTUQ0bktsRDFOMmc2N0RJOWNWLUk2RTNFT2ZnSWJSOFB2bUNSa3ZfNVZMY3BYb0NDUkhiTWQwMHZKcXJDMUhlaGlmdXlzcGdRa29FY1Q5M2d2QmM2SnFENXM0Zm1fSnNHT1YzWFJPOUlkNVFiZFFGeTF3eTRibDNuSGh4cGRkdHB4MGJLTWk2dENkZWpqVmh3THFraDZhTjJCSlIya0FGYV9aRXFhcjFnd1JWU2Uxbk1IRm5HN0NoQnp0dFJlVXRoQm9KNGdMOFNIQmtFMVRsczFMbmFOMWpQelc2MmVOQjd4azAxY1lqSUZaUlJNdjQ1cWhZajBUbDd0b1piUlBRRlBzQnBHWWY2NlVjUWxGTmNaNHZaSGJGYWU5c1BEd3RmZEE3cGxqZXVqX3k1ODJGNFVRZHh4dXJrVFhzSTkyYXJEYm52bFJxUUN3TEI3YzNPOWxxOGVjdTc2LWp0akQzeVFlOFFISk9NMkdCTzZtVmRoVTZPN0ZvaXBtZjV5Z2t4MjJqcFJqUUlBUkwyM0lBbG91WThmZmxfWmhZejBNbHBSdjF6RkVESWpCN1RRR1VxbnJBNDhsRDl4YVdYZDN5YVcyZ19nUUNKajF1cUdSTnd2cnFFSjlyRFVHSFVzcWx1UkdMQ3dlUTAwTnc?oc=5",
+      "title": "افتتاح قسم الإسعاف في مشفى إزرع الوطني بريف درعا بعد ترميمه وتزويده بالتجهيزات - خبر صح",
+      "publisher": "خبر صح",
+      "date": "2026-12-27",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wMWJqN0dobUUtdzk0U0VsRTFKZFpiSTAxaVEtbEhOTHFNVkNiYWpicHhWZ0ZvVDhEaENHdGNpMjRuR3lhWkFzdXNac1pQdw?oc=5",
+      "title": "رئيس الحكومة نواف سلام يتفقد جهود ترميم شجرة الميلاد التي أحرقت وسط بيروت - Lebanon ON",
+      "publisher": "Lebanon ON",
+      "date": "2026-12-24",
+      "status": "google-redirect",
+      "firstSeen": "2026-12-28"
+    },
     {
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uR3hYQk16RmZCRzBYUm9id09SV3N3Mk1hUDVNeDBidUpEOE1sZ242TG1EUk9DaUM1aVZ4QnBqUXFIemVoZU5ZUlcwRVhGRWdrLXFHZ3dudTFXZw?oc=5",
       "title": "(يونيسف): 100 ألف طفل في لبنان يواجهون خطر عدم العودة للمدارس العام المقبل - كونا",

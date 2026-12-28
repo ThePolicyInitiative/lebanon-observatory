@@ -3071,6 +3071,22 @@
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uR3hYQk16RmZCRzBYUm9id09SV3N3Mk1hUDVNeDBidUpEOE1sZ242TG1EUk9DaUM1aVZ4QnBqUXFIemVoZU5ZUlcwRVhGRWdrLXFHZ3dudTFXZw?oc=5": {
       "on": "2026-12-27",
       "outcome": "google-redirect"
+    },
+    "https://reliefweb.int/report/lebanon/lebanon-situation-analysis-07122026-13122026": {
+      "on": "2026-12-28",
+      "outcome": "rejected"
+    },
+    "https://reliefweb.int/report/lebanon/lebanon-protection-monitoring-situation-syrian-refugees-lebanon-3rd-quarter-2026": {
+      "on": "2026-12-28",
+      "outcome": "skip: The page reports on protection monitoring of Syrian refugees and contains no con"
+    },
+    "https://news.google.com/rss/articles/CBMi6gRBVV95cUxNZU5wSnBCMEF4anV1eUFJQ2U2QUJCN1NnckRyeUJwSGdpdXZ1ek1zd0RBN1NENElzdEdlV0s1cUhHWW90ajE2NnpySEJIQXk2M01ZU0pMMzBtclZkdjVKN2NCd1drQm9DV1AzNWc3TnhBYUJsYlhZZXhzTy1EMjNWTUQ0bktsRDFOMmc2N0RJOWNWLUk2RTNFT2ZnSWJSOFB2bUNSa3ZfNVZMY3BYb0NDUkhiTWQwMHZKcXJDMUhlaGlmdXlzcGdRa29FY1Q5M2d2QmM2SnFENXM0Zm1fSnNHT1YzWFJPOUlkNVFiZFFGeTF3eTRibDNuSGh4cGRkdHB4MGJLTWk2dENkZWpqVmh3THFraDZhTjJCSlIya0FGYV9aRXFhcjFnd1JWU2Uxbk1IRm5HN0NoQnp0dFJlVXRoQm9KNGdMOFNIQmtFMVRsczFMbmFOMWpQelc2MmVOQjd4azAxY1lqSUZaUlJNdjQ1cWhZajBUbDd0b1piUlBRRlBzQnBHWWY2NlVjUWxGTmNaNHZaSGJGYWU5c1BEd3RmZEE3cGxqZXVqX3k1ODJGNFVRZHh4dXJrVFhzSTkyYXJEYm52bFJxUUN3TEI3YzNPOWxxOGVjdTc2LWp0akQzeVFlOFFISk9NMkdCTzZtVmRoVTZPN0ZvaXBtZjV5Z2t4MjJqcFJqUUlBUkwyM0lBbG91WThmZmxfWmhZejBNbHBSdjF6RkVESWpCN1RRR1VxbnJBNDhsRDl4YVdYZDN5YVcyZ19nUUNKajF1cUdSTnd2cnFFSjlyRFVHSFVzcWx1UkdMQ3dlUTAwTnc?oc=5": {
+      "on": "2026-12-28",
+      "outcome": "google-redirect"
+    },
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wMWJqN0dobUUtdzk0U0VsRTFKZFpiSTAxaVEtbEhOTHFNVkNiYWpicHhWZ0ZvVDhEaENHdGNpMjRuR3lhWkFzdXNac1pQdw?oc=5": {
+      "on": "2026-12-28",
+      "outcome": "google-redirect"
     }
   }
 }
