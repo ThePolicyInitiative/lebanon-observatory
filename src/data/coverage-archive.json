@@ -1,6 +1,6 @@
 {
   "note": "Long-form coverage and analysis of the 2024 and 2026 wars and their aftermath, compiled by hand and kept beside the live feed as history. Dates are the publisher's own. Nothing here enters any count, matrix or map.",
-  "compiled": "2026-12-29",
+  "compiled": "2026-12-31",
   "items": [
     {
       "id": "c1",
@@ -3673,6 +3673,18 @@
       "focus": "This Data Friendly Space situation report, published via ReliefWeb, analyzes humanitarian conditions in Lebanon for the week of 23 to 29 November 2026 across shelter, education, food, health, protection, and WASH themes for decision-makers.",
       "focusAr": "يحلل هذا التقرير الوضعي الصادر عن Data Friendly Space عبر ReliefWeb الأوضاع الإنسانية في لبنان للأسبوع من 23 إلى 29 نوفمبر 2026، ويغطي المأوى والتعليم والغذاء والصحة والحماية والمياه والصرف الصحي لصانعي القرار.",
       "url": "https://reliefweb.int/report/lebanon/lebanon-situation-analysis-23112026-29112026"
+    },
+    {
+      "id": "c322",
+      "year": 2026,
+      "kind": "official",
+      "language": "en",
+      "publisher": "ReliefWeb (UNSCOL)",
+      "title": "Statement attributable to the Spokesperson for the Secretary-General - on the conclusion of UNIFIL's mandate",
+      "date": "2026-12-31",
+      "focus": "The spokesperson for the UN Secretary-General marks the conclusion of UNIFIL's mandate on 31 December 2026 and the beginning of an orderly drawdown and withdrawal to be completed within one year, crediting the mission since 1978 with impartial monitoring, military liaison, humanitarian access, shelter and evacuation support for civilians, and mine and unexploded ordnance clearance. The statement pays tribute to the tens of thousands of peacekeepers from 72 troop-contributing countries, repeats the call on the parties to comply with resolution 1701 and to ensure the safety of UN personnel, and urges sustained international support for the Lebanese Armed Forces.",
+      "focusAr": "يشير المتحدث باسم الأمين العام للأمم المتحدة إلى انتهاء ولاية اليونيفيل في 31 كانون الأول 2026 وبدء انسحاب منظم وسحب للقوة يكتمل خلال سنة واحدة، منوهاً بما قدمته البعثة منذ 1978 من مراقبة محايدة واتصال عسكري وتسهيل وصول المساعدات الإنسانية وتوفير المأوى والإخلاء للمدنيين وإزالة الألغام والذخائر غير المنفجرة. ويشيد البيان بعشرات الآلاف من حفظة السلام من 72 دولة مساهمة، ويكرر الدعوة إلى امتثال الأطراف للقرار 1701 وضمان سلامة موظفي الأمم المتحدة، ويحث على دعم دولي مستمر للجيش اللبناني.",
+      "url": "https://reliefweb.int/report/lebanon/statement-attributable-spokesperson-secretary-general-conclusion-unifils-mandate"
     }
   ],
   "noteAr": "تغطية وتحليلات مطوّلة لحربَي 2024 و2026 وما تلاهما، جُمعت يدوياً وحُفظت إلى جانب الشريط المباشر بوصفها أرشيفاً. التواريخ هي تواريخ النشر لدى الناشر نفسه. ولا شيء هنا يدخل في عدّ أو مصفوفة أو خريطة."
